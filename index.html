@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning Lab — Personal Playground</title>
+  <meta name="description" content="A playful playground with a contact form, responsive layout, and a dynamic to-do list." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora">
+    <!-- Floating glass nav -->
+    <nav class="nav">
+      <div class="nav-inner glass">
+        <a href="#" class="brand">
+          <span class="brand-mark">✦</span>
+          <span class="brand-text">Learning Lab</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#features">Craft</a></li>
+          <li><a href="#tasks">Tasks</a></li>
+          <li><a href="#connect">Connect</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="container">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="pill">
+          <span class="dot"></span> Personal Playground
+        </div>
+        <h1 class="hero-title">
+          A tiny lab for <span class="gradient-text">curious builders</span>.
+        </h1>
+        <p class="hero-sub">
+          Tap a checkbox. Send a message. Resize the window. Everything here is small,
+          soft, and made to be played with.
+        </p>
+      </section>
+
+      <!-- Feature cards: CSS Grid (responsive) -->
+      <section id="features" class="features">
+        <article class="feature-card">
+          <div class="feature-icon icon-primary"><span class="i-square"></span></div>
+          <h3>Layouts</h3>
+          <p>Responsive Grid</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon icon-pink"><span class="i-circle"></span></div>
+          <h3>Forms</h3>
+          <p>Live Validation</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon icon-mint"><span class="i-diamond"></span></div>
+          <h3>DOM Play</h3>
+          <p>Add &amp; Remove</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon icon-ink"><span class="i-bar"></span></div>
+          <h3>Style</h3>
+          <p>Pure CSS</p>
+        </article>
+      </section>
+
+      <!-- Tasks + Contact: Flexbox two-column -->
+      <div class="split">
+        <!-- Tasks -->
+        <section id="tasks" class="card glass">
+          <header class="card-head">
+            <h2>Tasks</h2>
+            <span id="taskBadge" class="badge">0 to go</span>
+          </header>
+
+          <form id="todoForm" class="todo-form" novalidate>
+            <input id="todoInput" type="text" placeholder="What's next?" autocomplete="off" />
+            <button type="submit" class="btn btn-primary">Add task</button>
+          </form>
+
+          <ul id="todoList" class="todo-list"></ul>
+        </section>
+
+        <!-- Contact -->
+        <section id="connect" class="card glass contact">
+          <div class="blob blob-pink"></div>
+          <div class="blob blob-indigo"></div>
+
+          <header>
+            <p class="kicker">Connect</p>
+            <h2>Say hello</h2>
+          </header>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="field">
+              <input id="name" name="name" type="text" placeholder="Your name" />
+              <p class="error" data-for="name"></p>
+            </div>
+            <div class="field">
+              <input id="email" name="email" type="email" placeholder="you@somewhere.com" />
+              <p class="error" data-for="email"></p>
+            </div>
+            <div class="field">
+              <textarea id="message" name="message" rows="4" placeholder="Say something creative…"></textarea>
+              <p class="error" data-for="message"></p>
+            </div>
+            <button type="submit" class="btn btn-ink">Send message</button>
+            <p id="contactSuccess" class="success" hidden>✦ Sent. Talk soon.</p>
+          </form>
+        </section>
+      </div>
+
+      <footer class="footer">
+        <div class="rule"></div>
+        <p>Crafted with HTML, CSS &amp; JavaScript · A small place to learn out loud.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
